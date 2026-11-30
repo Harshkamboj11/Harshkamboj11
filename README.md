@@ -27,7 +27,7 @@ React • TypeScript • Tailwind
 Git • Postman • Debugging production issues  
 
 @interests  
-Designing scalable backend systems  
+Designing scalable backend systems
 Understanding how large systems are structured  
 Building digital products from idea to launch  
 Solving real-world problems through engineering
