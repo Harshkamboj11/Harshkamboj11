@@ -7,7 +7,7 @@ Some projects scaled. Some broke.
 Every one of them improved my engineering depth.
 
 @building  
-[Oldlance](https://github.com/Harshkamboj11/retired-professionals-webapp) — MERN Marketplace for retired professionals  
+[Oldlance](https://github.com/Harshkamboj11/retired-professionals-webapp) — MERN Marketplace for retired professionals
 [SurplusFlow](https://github.com/Harshkamboj11/surplusFlow) — Platform connecting NGOs with surplus food providers  
 [SplitWise](https://github.com/Harshkamboj11/splitWise) — TypeScript + PostgreSQL expense system  
 [kartiffy.in](https://kartiffy.in) — E-commerce / Shopify / Funnel Optimization  
