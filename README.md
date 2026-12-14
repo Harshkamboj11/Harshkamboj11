@@ -24,7 +24,7 @@ C++ (Core + DSA)
 Node.js • Express • MongoDB • PostgreSQL • MySQL  
 REST APIs • JWT • RBAC • WebSockets  
 React • TypeScript • Tailwind  
-Git • Postman • Debugging production issues  
+Git • Postman • Debugging production issues
 
 @interests  
 Designing scalable backend systems
